@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.5;
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+section {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background-color: #fafafa;
+}
+
+h2 {
+  color: #333;
+}
+
+button {
+  margin: 5px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+#hoverBox {
+  width: 150px;
+  height: 150px;
+  background-color: orange;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+#box {
+  width: 200px;
+  height: 100px;
+  background-color: lightgray;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+#taskList li {
+  margin: 5px 0;
+}
+
+#taskList span {
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+}
